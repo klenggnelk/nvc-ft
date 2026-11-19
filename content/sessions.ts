@@ -464,6 +464,10 @@ export const sessions: Session[] = [
   {
     number: 5,
     title: { en: "Putting It All Together", no: "Å sette det hele sammen" },
+    recordings: [
+      { youtubeId: "QaXnslMkdD8", title: { en: "Recording, part 1", no: "Opptak, del 1" } },
+      { youtubeId: "wrqa89bnfZ8", title: { en: "Recording, part 2", no: "Opptak, del 2" } },
+    ],
     subtitle: { en: "OFNR in real life", no: "OFBA i det virkelige liv" },
     description: { en: "Now we connect the pieces: observations, feelings, needs and requests. We'll use them both to express ourselves honestly and to listen with empathy. Come prepared with a real situation from your life that you'd like to work with. This is where the model becomes a living practice.", no: "Nå setter vi delene sammen: observasjoner, følelser, behov og anmodninger. Vi bruker dem både til å uttrykke oss ærlig og til å lytte med empati. Ta med en virkelig situasjon fra livet ditt som du vil jobbe med. Det er her modellen blir en levende praksis." },
     topics: [
