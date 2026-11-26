@@ -492,6 +492,9 @@ export const sessions: Session[] = [
   {
     number: 6,
     title: { en: "Self-Empathy", no: "Selvempati" },
+    recordings: [
+      { youtubeId: "7ZiE3804gHE", title: { en: "Recording", no: "Opptak" } },
+    ],
     subtitle: { en: "Meeting ourselves with kindness", no: "Å møte oss selv med vennlighet" },
     description: { en: "The harshest voice many of us hear is our own. In this session we turn NVC inward. You'll learn to translate self-judgment into feelings and needs, and to grow understanding for different parts of yourself. We'll use chair work to give each inner voice a place to be heard.", no: "Den strengeste stemmen mange av oss hører, er vår egen. I denne samlingen vender vi IVK innover. Du lærer å oversette selvkritikk til følelser og behov, og å få mer forståelse for ulike deler av deg selv. Vi bruker stolarbeid for å gi hver indre stemme et sted å bli hørt." },
     topics: [
@@ -517,6 +520,14 @@ export const sessions: Session[] = [
       rosenbergEpisode("s6-podcast-communicate-with-ourselves", "How We Communicate with Ourselves", "31VbjKJgmuPR68X0eAUtrt"),
     ],
     exercises: [
+      {
+        id: "s6-four-reaction-chairs",
+        title: { en: "From the session: four reaction chairs", no: "Fra samlingen: fire reaksjonsstoler" },
+        instructions: {
+          en: "An exercise based on Peggy Smith's four reaction chairs. Do it in pairs or small groups.\n\n1. Think of an experience that was somehow triggering for you.\n\n2. Place four empty chairs in front of you, one for each way of reacting:\n• Chair 1 (Blaming the other): treating whatever is happening as definitely your fault.\n• Chair 2 (Blaming yourself): treating whatever is happening as definitely my fault.\n• Chair 3 (Self-empathy): connecting your own feelings to your underlying needs.\n• Chair 4 (Empathy for the other): making empathic guesses about the other person's feelings and needs.\n\n3. Your partner plays the other person and starts by saying or doing what happened in your experience.\n\n4. Sit in each chair in turn and say your reaction out loud, as it would sound from that chair.\n\nAfterwards, notice how each chair felt in your body.",
+          no: "En øvelse basert på Peggy Smiths fire reaksjonsstoler. Gjør den i par eller små grupper.\n\n1. Tenk på en opplevelse som på en eller annen måte trigget deg.\n\n2. Sett fire tomme stoler foran deg, én for hver måte å reagere på:\n• Stol 1 (Å klandre den andre): å se det som skjer som helt sikkert din feil.\n• Stol 2 (Å klandre seg selv): å se det som skjer som helt sikkert min feil.\n• Stol 3 (Selvempati): å knytte egne følelser til behovene under.\n• Stol 4 (Empati med den andre): å gjette empatisk på den andres følelser og behov.\n\n3. Partneren din spiller den andre personen og begynner med å si eller gjøre det som skjedde i opplevelsen din.\n\n4. Sett deg i hver stol etter tur og si reaksjonen din høyt, slik den ville låtet fra den stolen.\n\nLegg etterpå merke til hvordan hver stol kjentes i kroppen.",
+        },
+      },
       {
         id: "s6-translate-jackal",
         title: { en: "Translate your inner jackal", no: "Oversett den indre sjakalen din" },
