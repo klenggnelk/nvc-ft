@@ -543,6 +543,9 @@ export const sessions: Session[] = [
   {
     number: 7,
     title: { en: "Empathy and Not-Empathy", no: "Empati og ikke-empati" },
+    recordings: [
+      { youtubeId: "XkOCofJBxUU", title: { en: "Recording", no: "Opptak" } },
+    ],
     subtitle: { en: "Refining our listening", no: "Å finslipe lyttingen vår" },
     description: { en: "Most of us respond to others with good intentions: advice, comfort, stories of our own, questions. Yet these can leave people feeling unheard. We'll explore our habitual responses with curiosity rather than judgment, and practise staying with empathy a little longer than feels natural.", no: "De fleste av oss svarer andre med gode intensjoner: råd, trøst, egne historier, spørsmål. Likevel kan dette gjøre at folk ikke føler seg hørt. Vi utforsker de vanlige svarene våre med nysgjerrighet i stedet for vurdering, og øver på å bli værende i empatien litt lenger enn det som føles naturlig." },
     topics: [
