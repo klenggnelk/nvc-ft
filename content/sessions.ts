@@ -585,6 +585,10 @@ export const sessions: Session[] = [
   {
     number: 8,
     title: { en: "Challenging Dialogues", no: "Utfordrende samtaler" },
+    recordings: [
+      { youtubeId: "0UJntCNaH2Q", title: { en: "Recording, part 1", no: "Opptak, del 1" } },
+      { youtubeId: "RdnoLrnBMFM", title: { en: "Recording, part 2", no: "Opptak, del 2" } },
+    ],
     subtitle: { en: "Staying connected when it matters most", no: "Å holde kontakten når det betyr mest" },
     description: { en: "NVC is easy when everyone is calm. The real test comes when we think we are criticised, feel triggered or stuck. We'll practise pausing, using emergency self-empathy, hearing anger and criticism as expressions of needs, and saying a clear \"no\". Bring a conversation you dread, or one that didn't go the way you hoped.", no: "IVK er lett når alle er rolige. Den virkelige prøven kommer når vi tror vi blir kritisert, blir trigget eller står fast. Vi øver på å ta en pause, bruke førstehjelps-selvempati, høre sinne og kritikk som uttrykk for behov, og si et tydelig «nei». Ta med en samtale du gruer deg til, eller en som ikke gikk slik du håpet." },
     topics: [
@@ -607,6 +611,22 @@ export const sessions: Session[] = [
     },
     resources: [book("s8-ch10", 10, "Expressing anger fully", "Å uttrykke sinne fullt ut")],
     exercises: [
+      {
+        id: "s8-anger-sentence",
+        title: { en: "From the session: expressing anger fully", no: "Fra samlingen: å uttrykke sinne fullt ut" },
+        instructions: {
+          en: "1. Think of a situation that made you feel angry. Try to put it in a sentence like this:\n\nI feel angry…\n• (Stimulus) …when I see / hear …, or when I recall hearing / seeing …\n• (Cause) …because I am telling myself … should / shouldn't …\n\n2. Your partner guesses the need behind the anger: \"When you are angry because you are telling yourself (abc) should / shouldn't (xyz), are you needing …?\"\n\n3. Add a sentence that explains why you guess that need.\n\nPractising alone? Ask yourself the same question.",
+          no: "1. Tenk på en situasjon som gjorde deg sint. Prøv å si det i en setning som dette:\n\nJeg er sint…\n• (Stimulus) …når jeg ser / hører …, eller når jeg husker at jeg hørte / så …\n• (Årsak) …fordi jeg sier til meg selv at … burde / ikke burde …\n\n2. Partneren din gjetter behovet bak sinnet: «Når du er sint fordi du sier til deg selv at (abc) burde / ikke burde (xyz), trenger du da …?»\n\n3. Legg til en setning som forklarer hvorfor du gjetter det behovet.\n\nØver du alene? Still deg selv det samme spørsmålet.",
+        },
+      },
+      {
+        id: "s8-swap-feelings-needs",
+        title: { en: "From the session: seeing each other's feelings and needs", no: "Fra samlingen: å se hverandres følelser og behov" },
+        instructions: {
+          en: "Do this with the other person, or with someone acting as the other person.\n\n1. Think of a situation that happened between you and another person.\n\n2. Put down 3–5 feelings: use the feelings cards, or write them down.\n\n3. Put down 3–5 needs: use the needs cards, or write them down.\n\n4. Swap sides and look at the other person's feelings and needs.\n\n5. Read them to each other: \"I see that you are feeling …\" and \"I see that you are needing …\"\n\n6. Ask questions to understand the feelings and needs better, until the other person can say: \"This is how I want to be heard.\"\n\n7. Go back to your own feelings and needs and see if something shifts.\n\n8. Share if something has changed. Did you add or remove any feelings or needs?",
+          no: "Gjør dette med den andre personen, eller med noen som spiller den andre personen.\n\n1. Tenk på en situasjon som skjedde mellom deg og en annen person.\n\n2. Legg fram 3–5 følelser: bruk følelseskortene, eller skriv dem ned.\n\n3. Legg fram 3–5 behov: bruk behovskortene, eller skriv dem ned.\n\n4. Bytt plass og se på den andres følelser og behov.\n\n5. Les dem for hverandre: «Jeg ser at du føler …» og «Jeg ser at du trenger …»\n\n6. Still spørsmål for å forstå følelsene og behovene bedre, til den andre kan si: «Slik vil jeg bli hørt.»\n\n7. Gå tilbake til dine egne følelser og behov, og se om noe har endret seg.\n\n8. Del om noe har forandret seg. Har du lagt til eller tatt bort følelser eller behov?",
+        },
+      },
       {
         id: "s8-emergency-self-empathy",
         title: { en: "Emergency self-empathy", no: "Førstehjelps-selvempati" },
