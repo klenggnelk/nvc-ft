@@ -73,8 +73,8 @@ const translations: Record<string, string> = {
     "Wiki hii, tambua wakati mmoja ambapo wewe (au mtu aliye karibu nawe) alitumia moja ya mambo manne: lebo (“yeye ni mvivu”), kukana uwajibikaji (“nililazimika”), fikra za kustahili (“anastahili”) au dai. Liandike. Kisha jiulize: nini hasa kilitokea, kama kamera ingeona?",
   "Feelings and Needs":
     "Hisia na mahitaji",
-  "Picture Needs Cards (The No-Fault Zone) — PDF to print":
-    "Kadi za picha za mahitaji (The No-Fault Zone) — PDF ya kuchapisha",
+  "IVK feelings and needs cards — PDF to print":
+    "Kadi za IVK za hisia na mahitaji — PDF ya kuchapisha",
   "Please print this PDF before the session and have the cards with you.":
     "Tafadhali chapisha PDF hii kabla ya kikao na uwe na kadi pamoja nawe.",
   "What's alive in us":
@@ -85,8 +85,8 @@ const translations: Record<string, string> = {
     "Hisia za mwili na hisia dhidi ya mawazo na hisia bandia",
   "Universal human needs vs. the strategies we use to meet them":
     "Mahitaji ya kibinadamu ya wote dhidi ya mikakati tunayotumia kuyatimiza",
-  "Our feelings tell us whether our needs are being met. Rosenberg asks us to build a rich vocabulary for feelings, and to notice when \"I feel…\" is really a thought: \"I feel that you…\", or words like ignored, misunderstood or betrayed, which say what we think others are doing to us. The Feelings vs. Faux Feelings list helps us translate those words. The key message of chapter 5 is that what others do may be the stimulus of our feelings, but never the cause. The cause is our own needs. When we hear a hard message, we have four options: blame ourselves, blame the other person, sense our own feelings and needs, or sense theirs. The Feelings and Needs Inventory and the picture needs cards help us find words for what is alive in us.":
-    "Hisia zetu zinatuambia kama mahitaji yetu yanatimizwa. Rosenberg anatuomba tujenge msamiati tajiri wa hisia, na kutambua wakati “ninahisi…” ni wazo kwa kweli: “ninahisi kwamba wewe…”, au maneno kama kupuuzwa, kutoeleweka au kusalitiwa, yanayosema tunachofikiri wengine wanatufanyia. Orodha ya Hisia dhidi ya Hisia Bandia inatusaidia kutafsiri maneno hayo. Ujumbe mkuu wa sura ya 5 ni kwamba wengine wanachofanya kinaweza kuwa kichocheo cha hisia zetu, lakini kamwe si chanzo. Chanzo ni mahitaji yetu wenyewe. Tunaposikia ujumbe mgumu, tuna njia nne: kujilaumu, kumlaumu mwingine, kuhisi hisia na mahitaji yetu, au kuhisi yake. Orodha ya Hisia na Mahitaji na kadi za picha za mahitaji zinatusaidia kupata maneno kwa kile kilicho hai ndani yetu.",
+  "Our feelings tell us whether our needs are being met. Rosenberg asks us to build a rich vocabulary for feelings, and to notice when \"I feel…\" is really a thought: \"I feel that you…\", or words like ignored, misunderstood or betrayed, which say what we think others are doing to us. The Feelings vs. Faux Feelings list helps us translate those words. The key message of chapter 5 is that what others do may be the stimulus of our feelings, but never the cause. The cause is our own needs. When we hear a hard message, we have four options: blame ourselves, blame the other person, sense our own feelings and needs, or sense theirs. The Feelings and Needs Inventory and the IVK feelings and needs cards help us find words for what is alive in us.":
+    "Hisia zetu zinatuambia kama mahitaji yetu yanatimizwa. Rosenberg anatuomba tujenge msamiati tajiri wa hisia, na kutambua wakati “ninahisi…” ni wazo kwa kweli: “ninahisi kwamba wewe…”, au maneno kama kupuuzwa, kutoeleweka au kusalitiwa, yanayosema tunachofikiri wengine wanatufanyia. Orodha ya Hisia dhidi ya Hisia Bandia inatusaidia kutafsiri maneno hayo. Ujumbe mkuu wa sura ya 5 ni kwamba wengine wanachofanya kinaweza kuwa kichocheo cha hisia zetu, lakini kamwe si chanzo. Chanzo ni mahitaji yetu wenyewe. Tunaposikia ujumbe mgumu, tuna njia nne: kujilaumu, kumlaumu mwingine, kuhisi hisia na mahitaji yetu, au kuhisi yake. Orodha ya Hisia na Mahitaji na kadi za IVK za hisia na mahitaji zinatusaidia kupata maneno kwa kile kilicho hai ndani yetu.",
   "Rosenberg, Nonviolent Communication — Chapter 4: Identifying and expressing feelings":
     "Rosenberg, Nonviolent Communication — Sura ya 4: Kutambua na kueleza hisia",
   "Rosenberg, Nonviolent Communication — Chapter 5: Taking responsibility for our feelings":
@@ -1160,6 +1160,9 @@ const translations: Record<string, string> = {
     "Kutoka kwenye kikao: kuona hisia na mahitaji ya kila mmoja",
   "Do this with the other person, or with someone acting as the other person.\n\n1. Think of a situation that happened between you and another person.\n\n2. Put down 3–5 feelings: use the feelings cards, or write them down.\n\n3. Put down 3–5 needs: use the needs cards, or write them down.\n\n4. Swap sides and look at the other person's feelings and needs.\n\n5. Read them to each other: \"I see that you are feeling …\" and \"I see that you are needing …\"\n\n6. Ask questions to understand the feelings and needs better, until the other person can say: \"This is how I want to be heard.\"\n\n7. Go back to your own feelings and needs and see if something shifts.\n\n8. Share if something has changed. Did you add or remove any feelings or needs?":
     "Fanyeni hivi na mtu yule mwingine, au na mtu anayeigiza kama mtu yule mwingine.\n\n1. Fikiria hali iliyotokea kati yako na mtu mwingine.\n\n2. Weka hisia 3–5: tumia kadi za hisia, au ziandike.\n\n3. Weka mahitaji 3–5: tumia kadi za mahitaji, au yaandike.\n\n4. Badilishaneni nafasi na mwangalie hisia na mahitaji ya mwenzako.\n\n5. Someaneni: “Ninaona kwamba unahisi …” na “Ninaona kwamba unahitaji …”\n\n6. Ulizeni maswali ili kuelewa hisia na mahitaji vizuri zaidi, hadi mwenzako aweze kusema: “Hivi ndivyo ninavyotaka kusikilizwa.”\n\n7. Rudi kwenye hisia na mahitaji yako mwenyewe, na uone kama kuna kitu kimebadilika.\n\n8. Shirikini kama kuna kitu kimebadilika. Je, mmeongeza au kuondoa hisia au mahitaji yoyote?",
+  // IVK feelings and needs cards
+  "27 cards: 16 feelings, 9 needs and 2 guide cards, in your chosen language. Please print them at 100 % and cut them out before the session, and have them with you.":
+    "Kadi 27: hisia 16, mahitaji 9 na kadi 2 za mwongozo, kwa lugha uliyochagua. Tafadhali zichapishe kwa 100 % na uzikate kabla ya kikao, na uwe nazo.",
 };
 
 export default translations;

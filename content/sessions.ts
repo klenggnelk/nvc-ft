@@ -232,14 +232,23 @@ export const sessions: Session[] = [
     ],
     bring: [
       {
-        id: "s2-picture-needs-cards",
+        id: "s2-ivk-feelings-needs-cards",
         kind: "handout",
-        title: { en: "Picture Needs Cards (The No-Fault Zone) — PDF to print", no: "Bildekort for behov (The No-Fault Zone) – PDF til utskrift" },
-        url: "https://thenofaultzone.com/cards_picture_needs_print_download_english_2018_merged.pdf",
-        note: {
-          en: "Please print this PDF before the session and have the cards with you.",
-          no: "Skriv ut denne PDF-en før samlingen og ha kortene klare.",
+        title: { en: "IVK feelings and needs cards — PDF to print", no: "IVK-kort med følelser og behov – PDF til utskrift" },
+        url: "/downloads/ivk-feelings-needs-cards-en.pdf",
+        urlByLanguage: {
+          no: "/downloads/ivk-feelings-needs-cards-no.pdf",
+          fr: "/downloads/ivk-feelings-needs-cards-fr.pdf",
+          ro: "/downloads/ivk-feelings-needs-cards-ro.pdf",
+          sw: "/downloads/ivk-feelings-needs-cards-sw.pdf",
+          am: "/downloads/ivk-feelings-needs-cards-am.pdf",
+          pa: "/downloads/ivk-feelings-needs-cards-pa.pdf",
         },
+        note: {
+          en: "27 cards: 16 feelings, 9 needs and 2 guide cards, in your chosen language. Please print them at 100 % and cut them out before the session, and have them with you.",
+          no: "27 kort: 16 følelser, 9 behov og 2 veiledningskort, på språket du har valgt. Skriv dem ut i 100 % og klipp dem ut før samlingen, og ha dem med deg.",
+        },
+      },
       },
     ],
     subtitle: { en: "What's alive in us", no: "Det som lever i oss" },
@@ -248,7 +257,7 @@ export const sessions: Session[] = [
       { en: "Body sensations and feelings vs. thoughts and faux feelings", no: "Kroppsfornemmelser og følelser vs. tanker og falske følelser" },
       { en: "Universal human needs vs. the strategies we use to meet them", no: "Universelle menneskelige behov vs. strategiene vi bruker for å møte dem" },
     ],
-    takeaways: { en: "Our feelings tell us whether our needs are being met. Rosenberg asks us to build a rich vocabulary for feelings, and to notice when \"I feel…\" is really a thought: \"I feel that you…\", or words like ignored, misunderstood or betrayed, which say what we think others are doing to us. The Feelings vs. Faux Feelings list helps us translate those words. The key message of chapter 5 is that what others do may be the stimulus of our feelings, but never the cause. The cause is our own needs. When we hear a hard message, we have four options: blame ourselves, blame the other person, sense our own feelings and needs, or sense theirs. The Feelings and Needs Inventory and the picture needs cards help us find words for what is alive in us.", no: "Følelsene våre forteller oss om behovene våre blir møtt. Rosenberg ber oss bygge et rikt ordforråd for følelser, og legge merke til når «jeg føler…» egentlig er en tanke: «jeg føler at du…», eller ord som oversett, misforstått eller sviktet, som sier hva vi tror andre gjør mot oss. Listen Følelser vs. falske følelser hjelper oss å oversette slike ord. Hovedbudskapet i kapittel 5 er at det andre gjør kan være stimulus for følelsene våre, men aldri årsaken. Årsaken er våre egne behov. Når vi hører et vanskelig budskap, har vi fire valg: å klandre oss selv, å klandre den andre, å kjenne etter egne følelser og behov, eller å kjenne etter den andres. Oversikten over følelser og behov og bildekortene for behov hjelper oss å finne ord for det som lever i oss." },
+    takeaways: { en: "Our feelings tell us whether our needs are being met. Rosenberg asks us to build a rich vocabulary for feelings, and to notice when \"I feel…\" is really a thought: \"I feel that you…\", or words like ignored, misunderstood or betrayed, which say what we think others are doing to us. The Feelings vs. Faux Feelings list helps us translate those words. The key message of chapter 5 is that what others do may be the stimulus of our feelings, but never the cause. The cause is our own needs. When we hear a hard message, we have four options: blame ourselves, blame the other person, sense our own feelings and needs, or sense theirs. The Feelings and Needs Inventory and the IVK feelings and needs cards help us find words for what is alive in us.", no: "Følelsene våre forteller oss om behovene våre blir møtt. Rosenberg ber oss bygge et rikt ordforråd for følelser, og legge merke til når «jeg føler…» egentlig er en tanke: «jeg føler at du…», eller ord som oversett, misforstått eller sviktet, som sier hva vi tror andre gjør mot oss. Listen Følelser vs. falske følelser hjelper oss å oversette slike ord. Hovedbudskapet i kapittel 5 er at det andre gjør kan være stimulus for følelsene våre, men aldri årsaken. Årsaken er våre egne behov. Når vi hører et vanskelig budskap, har vi fire valg: å klandre oss selv, å klandre den andre, å kjenne etter egne følelser og behov, eller å kjenne etter den andres. Oversikten over følelser og behov og IVK-kortene med følelser og behov hjelper oss å finne ord for det som lever i oss." },
     song: { title: "Underneath the Words", sunoId: "ef2fa07a-dc00-47e3-8c87-3bee2319c21a", url: "https://suno.com/s/62vdNUAnl363TEhs",
       chorus: [
         "Underneath the words I throw,",

@@ -73,8 +73,8 @@ const translations: Record<string, string> = {
     "በዚህ ሳምንት እናንተ (ወይም አጠገባችሁ ያለ ሰው) ከአራቱ ነገሮች አንዱን የተጠቀማችሁበትን አንድ ቅጽበት አስተውሉ፦ ስያሜ («ሰነፍ ናት»)፣ ኃላፊነትን መካድ («ማድረግ ነበረብኝ»)፣ «ይገባዋል» የሚል አስተሳሰብ («ይገባዋል») ወይም ግዳጅ። ጻፉት። ከዚያም ጠይቁ፦ ካሜራ እንደሚያየው በእርግጥ ምን ሆነ?",
   "Feelings and Needs":
     "ስሜቶችና ፍላጎቶች",
-  "Picture Needs Cards (The No-Fault Zone) — PDF to print":
-    "የፍላጎቶች የሥዕል ካርዶች (The No-Fault Zone) — የሚታተም PDF",
+  "IVK feelings and needs cards — PDF to print":
+    "የIVK የስሜቶችና የፍላጎቶች ካርዶች — የሚታተም PDF",
   "Please print this PDF before the session and have the cards with you.":
     "እባካችሁ ይህንን PDF ከክፍለ ጊዜው በፊት አትሙትና ካርዶቹን ይዛችሁ ኑ።",
   "What's alive in us":
@@ -85,8 +85,8 @@ const translations: Record<string, string> = {
     "የሰውነት ስሜቶችና ስሜቶች ከሐሳቦችና ከሐሰተኛ ስሜቶች ጋር ሲነጻጸሩ",
   "Universal human needs vs. the strategies we use to meet them":
     "ሁለንተናዊ የሰው ፍላጎቶች እነሱን ለማሟላት ከምንጠቀምባቸው ስልቶች ጋር ሲነጻጸሩ",
-  "Our feelings tell us whether our needs are being met. Rosenberg asks us to build a rich vocabulary for feelings, and to notice when \"I feel…\" is really a thought: \"I feel that you…\", or words like ignored, misunderstood or betrayed, which say what we think others are doing to us. The Feelings vs. Faux Feelings list helps us translate those words. The key message of chapter 5 is that what others do may be the stimulus of our feelings, but never the cause. The cause is our own needs. When we hear a hard message, we have four options: blame ourselves, blame the other person, sense our own feelings and needs, or sense theirs. The Feelings and Needs Inventory and the picture needs cards help us find words for what is alive in us.":
-    "ስሜቶቻችን ፍላጎቶቻችን እየተሟሉ መሆናቸውን ይነግሩናል። ሮዘንበርግ ለስሜቶች የበለጸገ የቃላት ክምችት እንድንገነባ፣ እና «ይሰማኛል…» በእርግጥ ሐሳብ የሚሆንበትን ጊዜ እንድናስተውል ይጠይቀናል፦ «አንተ… እንደሆንክ ይሰማኛል»፣ ወይም ችላ ተባልኩ፣ አልተረዱኝም፣ ተከዳሁ የመሳሰሉ ቃላት ሌሎች በእኛ ላይ የሚያደርጉትን የምናስበውን ይናገራሉ። የስሜቶችና የሐሰተኛ ስሜቶች ዝርዝር እነዚህን ቃላት እንድንተረጉም ይረዳናል። የምዕራፍ 5 ዋና መልእክት ሌሎች የሚያደርጉት የስሜቶቻችን ቀስቃሽ ሊሆን ይችላል፣ ነገር ግን ፈጽሞ ምክንያቱ አይደለም የሚል ነው። ምክንያቱ የራሳችን ፍላጎቶች ናቸው። ከባድ መልእክት ስንሰማ አራት አማራጮች አሉን፦ ራሳችንን መውቀስ፣ ሌላውን መውቀስ፣ የራሳችንን ስሜትና ፍላጎት ማስተዋል፣ ወይም የእነሱን ማስተዋል። የስሜቶችና የፍላጎቶች ዝርዝር እና የፍላጎቶች የሥዕል ካርዶች በውስጣችን ሕያው ለሆነው ቃላት እንድናገኝ ይረዱናል።",
+  "Our feelings tell us whether our needs are being met. Rosenberg asks us to build a rich vocabulary for feelings, and to notice when \"I feel…\" is really a thought: \"I feel that you…\", or words like ignored, misunderstood or betrayed, which say what we think others are doing to us. The Feelings vs. Faux Feelings list helps us translate those words. The key message of chapter 5 is that what others do may be the stimulus of our feelings, but never the cause. The cause is our own needs. When we hear a hard message, we have four options: blame ourselves, blame the other person, sense our own feelings and needs, or sense theirs. The Feelings and Needs Inventory and the IVK feelings and needs cards help us find words for what is alive in us.":
+    "ስሜቶቻችን ፍላጎቶቻችን እየተሟሉ መሆናቸውን ይነግሩናል። ሮዘንበርግ ለስሜቶች የበለጸገ የቃላት ክምችት እንድንገነባ፣ እና «ይሰማኛል…» በእርግጥ ሐሳብ የሚሆንበትን ጊዜ እንድናስተውል ይጠይቀናል፦ «አንተ… እንደሆንክ ይሰማኛል»፣ ወይም ችላ ተባልኩ፣ አልተረዱኝም፣ ተከዳሁ የመሳሰሉ ቃላት ሌሎች በእኛ ላይ የሚያደርጉትን የምናስበውን ይናገራሉ። የስሜቶችና የሐሰተኛ ስሜቶች ዝርዝር እነዚህን ቃላት እንድንተረጉም ይረዳናል። የምዕራፍ 5 ዋና መልእክት ሌሎች የሚያደርጉት የስሜቶቻችን ቀስቃሽ ሊሆን ይችላል፣ ነገር ግን ፈጽሞ ምክንያቱ አይደለም የሚል ነው። ምክንያቱ የራሳችን ፍላጎቶች ናቸው። ከባድ መልእክት ስንሰማ አራት አማራጮች አሉን፦ ራሳችንን መውቀስ፣ ሌላውን መውቀስ፣ የራሳችንን ስሜትና ፍላጎት ማስተዋል፣ ወይም የእነሱን ማስተዋል። የስሜቶችና የፍላጎቶች ዝርዝር እና የIVK የስሜቶችና የፍላጎቶች ካርዶች በውስጣችን ሕያው ለሆነው ቃላት እንድናገኝ ይረዱናል።",
   "Rosenberg, Nonviolent Communication — Chapter 4: Identifying and expressing feelings":
     "ሮዘንበርግ፣ Nonviolent Communication — ምዕራፍ 4፦ ስሜቶችን መለየትና መግለጽ",
   "Rosenberg, Nonviolent Communication — Chapter 5: Taking responsibility for our feelings":
@@ -1160,6 +1160,9 @@ const translations: Record<string, string> = {
     "ከክፍለ ጊዜው፦ የአንዳችን የሌላውን ስሜቶችና ፍላጎቶች ማየት",
   "Do this with the other person, or with someone acting as the other person.\n\n1. Think of a situation that happened between you and another person.\n\n2. Put down 3–5 feelings: use the feelings cards, or write them down.\n\n3. Put down 3–5 needs: use the needs cards, or write them down.\n\n4. Swap sides and look at the other person's feelings and needs.\n\n5. Read them to each other: \"I see that you are feeling …\" and \"I see that you are needing …\"\n\n6. Ask questions to understand the feelings and needs better, until the other person can say: \"This is how I want to be heard.\"\n\n7. Go back to your own feelings and needs and see if something shifts.\n\n8. Share if something has changed. Did you add or remove any feelings or needs?":
     "ይህንን ከሌላው ሰው ጋር፣ ወይም ሌላውን ሰው ሆኖ ከሚጫወት ሰው ጋር አድርጉት።\n\n1. በእናንተና በሌላ ሰው መካከል የተፈጠረን አንድ ሁኔታ አስቡ።\n\n2. 3–5 ስሜቶችን አስቀምጡ፦ የስሜት ካርዶችን ተጠቀሙ፣ ወይም ጻፏቸው።\n\n3. 3–5 ፍላጎቶችን አስቀምጡ፦ የፍላጎት ካርዶችን ተጠቀሙ፣ ወይም ጻፏቸው።\n\n4. ቦታ ተቀያየሩና የሌላውን ሰው ስሜቶችና ፍላጎቶች ተመልከቱ።\n\n5. ለአንዳችሁ ለሌላው አንብቡ፦ «… እንደሚሰማህ አያለሁ» እና «… እንደሚያስፈልግህ አያለሁ»\n\n6. ሌላው ሰው «መደመጥ የምፈልገው በዚህ መንገድ ነው» ማለት እስኪችል ድረስ ስሜቶቹንና ፍላጎቶቹን በተሻለ ለመረዳት ጥያቄዎችን ጠይቁ።\n\n7. ወደ ራሳችሁ ስሜቶችና ፍላጎቶች ተመልሳችሁ የሆነ ነገር መለወጡን እዩ።\n\n8. የሆነ ነገር ከተለወጠ አካፍሉ። ስሜቶችን ወይም ፍላጎቶችን ጨመራችሁ ወይስ አስወገዳችሁ?",
+  // IVK feelings and needs cards
+  "27 cards: 16 feelings, 9 needs and 2 guide cards, in your chosen language. Please print them at 100 % and cut them out before the session, and have them with you.":
+    "27 ካርዶች፦ 16 ስሜቶች፣ 9 ፍላጎቶችና 2 የመመሪያ ካርዶች፣ በመረጣችሁት ቋንቋ። እባካችሁ በ100 % አትማችሁ ከክፍለ ጊዜው በፊት ቁረጧቸው፣ ይዛችኋቸውም ኑ።",
 };
 
 export default translations;
