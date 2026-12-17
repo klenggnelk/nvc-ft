@@ -249,7 +249,6 @@ export const sessions: Session[] = [
           no: "27 kort: 16 følelser, 9 behov og 2 veiledningskort, på språket du har valgt. Skriv dem ut i 100 % og klipp dem ut før samlingen, og ha dem med deg.",
         },
       },
-      },
     ],
     subtitle: { en: "What's alive in us", no: "Det som lever i oss" },
     description: { en: "Behind every feeling is a need, met or unmet. In this session you'll learn to notice feelings in the body, spot thoughts dressed up as feelings (\"I feel ignored\"), and connect with the universal needs we all share. Many participants say this is where NVC really starts to make sense.", no: "Bak hver følelse ligger et behov, møtt eller ikke møtt. I denne samlingen lærer du å merke følelser i kroppen, oppdage tanker som er kledd ut som følelser («jeg føler meg oversett»), og få kontakt med de universelle behovene vi alle deler. Mange deltakere sier at det er her IVK virkelig begynner å gi mening." },
