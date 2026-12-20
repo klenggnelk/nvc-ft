@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import AnswerSheet from "@/app/components/AnswerSheet";
 import CheckGame from "@/app/components/CheckGame";
 import ExerciseCard from "@/app/components/ExerciseCard";
 import ResponseExamplesBox from "@/app/components/ResponseExamplesBox";
@@ -10,6 +11,7 @@ import SongPlayer from "@/app/components/SongPlayer";
 import { useLanguage } from "@/app/context/LanguageContext";
 import { formatSessionDate, getCopy, localize, type Language } from "@/app/lib/language";
 import { checksForSession } from "@/content/checks";
+import { worksheetsForSession } from "@/content/worksheets";
 import { course, getSession, resourceUrl, sessionDate, sessionFlow, sessions } from "@/content/sessions";
 
 const copyByLanguage: Record<
@@ -332,6 +334,10 @@ export default function SessionView({ sessionNumber }: { sessionNumber: number }
           ))}
         </section>
       )}
+
+      {worksheetsForSession(session.number).map((sheet) => (
+        <AnswerSheet key={sheet.id} sheet={sheet} />
+      ))}
 
       {sessionChecks.length > 0 && (
         <section id="check" className="scroll-mt-6 space-y-3">
