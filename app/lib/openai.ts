@@ -3,7 +3,8 @@ import OpenAI from "openai";
 // Created on first use so the app still builds and runs without a key (AI features just return an error).
 let client: OpenAI | null = null;
 
-export const AI_MODEL = "gpt-5-mini";
+// gpt-5-mini was shut down on 11 Dec 2026; gpt-6.1-terra is OpenAI's listed replacement.
+export const AI_MODEL = "gpt-6.1-terra";
 
 /**
  * Reads the key and forgives common paste mistakes in Vercel / .env.local:

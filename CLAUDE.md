@@ -6,7 +6,7 @@ Three areas: **Resources** (material per session), **Exercises** (practice betwe
 Sister app to Giraffe (`klenggnelk/nvc-coach`); same stack, kept fully separate.
 
 ## Stack
-Next.js 16 (App Router) · React 19 · TypeScript 5 · Tailwind CSS v4 · ESLint 9 · OpenAI Node SDK v7 (Responses API, `gpt-5-mini`) · deployed on Vercel. Node 22+.
+Next.js 16 (App Router) · React 19 · TypeScript 5 · Tailwind CSS v4 · ESLint 9 · OpenAI Node SDK v7 (Responses API, `gpt-6.1-terra`) · deployed on Vercel. Node 22+.
 
 ## Layout
 - `app/` — pages (`page.tsx` per route), `layout.tsx`, `globals.css` (colour tokens incl. dark mode)
